@@ -1,0 +1,164 @@
+{
+  "projectType": "saas",
+  "projectName": "Carbon",
+  "projectDescription": "Open source ERP, MES and QMS for manufacturing - perfect for complex assembly, contract manufacturing, and configure to order.",
+  "theme": "aspen",
+  "primaryColor": "#10b981",
+  "lightColor": "#34d399",
+  "darkColor": "#059669",
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Documentation",
+        "groups": [
+          {
+            "group": "Get Started",
+            "pages": [
+              "introduction",
+              "quickstart",
+              "installation"
+            ]
+          },
+          {
+            "group": "Core Concepts",
+            "pages": [
+              "concepts/architecture",
+              "concepts/authentication",
+              "concepts/permissions",
+              "concepts/data-model"
+            ]
+          },
+          {
+            "group": "ERP Features",
+            "pages": [
+              "features/erp/overview",
+              "features/erp/items",
+              "features/erp/bill-of-materials",
+              "features/erp/sales",
+              "features/erp/purchasing",
+              "features/erp/inventory",
+              "features/erp/production",
+              "features/erp/accounting"
+            ]
+          },
+          {
+            "group": "MES Features",
+            "pages": [
+              "features/mes/overview",
+              "features/mes/work-orders",
+              "features/mes/scheduling",
+              "features/mes/traceability"
+            ]
+          },
+          {
+            "group": "Quality Management",
+            "pages": [
+              "features/quality/overview",
+              "features/quality/inspections",
+              "features/quality/non-conformance"
+            ]
+          },
+          {
+            "group": "Advanced Features",
+            "pages": [
+              "features/advanced/custom-fields",
+              "features/advanced/configurator",
+              "features/advanced/mrp",
+              "features/advanced/ai-agents"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Integrations",
+        "groups": [
+          {
+            "group": "Overview",
+            "pages": [
+              "integrations/overview",
+              "integrations/webhooks"
+            ]
+          },
+          {
+            "group": "Third-Party Services",
+            "pages": [
+              "integrations/stripe",
+              "integrations/quickbooks",
+              "integrations/slack",
+              "integrations/onshape"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "API Reference",
+        "groups": [
+          {
+            "group": "Getting Started",
+            "pages": [
+              "api/introduction",
+              "api/authentication",
+              "api/rate-limits"
+            ]
+          },
+          {
+            "group": "Resources",
+            "pages": [
+              "api/resources/items",
+              "api/resources/customers",
+              "api/resources/sales-orders",
+              "api/resources/purchase-orders",
+              "api/resources/work-orders"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Deployment",
+        "groups": [
+          {
+            "group": "Self-Hosting",
+            "pages": [
+              "deployment/overview",
+              "deployment/requirements",
+              "deployment/environment-variables",
+              "deployment/docker",
+              "deployment/aws"
+            ]
+          },
+          {
+            "group": "Operations",
+            "pages": [
+              "deployment/database-migrations",
+              "deployment/monitoring",
+              "deployment/backup"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "Full-featured ERP for manufacturing",
+    "Manufacturing Execution System (MES)",
+    "Quality Management System (QMS)",
+    "Nested Bill of Materials",
+    "Material Requirements Planning (MRP)",
+    "Product Configurator",
+    "Full Traceability",
+    "Row-level Security with ABAC",
+    "Real-time Subscriptions",
+    "REST API with Webhooks",
+    "Third-party Integrations",
+    "AI Agents and MCP Support"
+  ],
+  "publicApiSurface": [
+    "Supabase Client API",
+    "REST API Endpoints",
+    "Webhooks",
+    "Edge Functions",
+    "Custom Fields API",
+    "Configurator API",
+    "MCP Server/Client"
+  ]
+}
